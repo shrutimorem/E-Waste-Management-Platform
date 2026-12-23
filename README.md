@@ -2,13 +2,13 @@
 
 A web-based platform developed to promote responsible electronic waste recycling and encourage sustainable practices. The platform helps users register electronic devices for recycling, track environmental impact, earn eco-credits, and explore eco-friendly rewards.
 
-## 🌱 Project Overview
+## Project Overview
 
 Electronic waste is a growing environmental concern. This project aims to make e-waste recycling more accessible, engaging, and transparent through a digital platform.
 
 Developed as a team project for **Innovation Marathon 2026**.
 
-## ✨ Key Features
+## Key Features
 
 - **Device Registration:** Register electronic devices such as laptops, smartphones, tablets, and desktops for recycling.
 - **Eco-Credit System:** Earn credits based on recycling and environmental impact.
@@ -20,7 +20,7 @@ Developed as a team project for **Innovation Marathon 2026**.
 - **Responsive Interface:** User-friendly experience across different screen sizes.
 - **Language & Theme Options:** English/Hindi support and dark/light mode.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 **Frontend**
 - HTML5
@@ -36,7 +36,7 @@ Developed as a team project for **Innovation Marathon 2026**.
 - MongoDB
 - Mongoose
 
-## 👩‍💻 My Contribution
+## My Contribution
 
 **Role: Frontend Development & UI Design**
 
@@ -45,12 +45,12 @@ Developed as a team project for **Innovation Marathon 2026**.
 - Contributed to designing and styling user-facing interface components.
 - Collaborated with team members to build the overall web application.
 
-## 🔗 Project Links
+## Project Links
 
 - **Live Demo:** https://ewaste-management-xyz.netlify.app/
 - **Original Team Repository:** https://github.com/rohitgitcode/ewaste-app
 
-## 👥 Project Type
+## Project Type
 
 Team Project — Innovation Marathon 2026
 
