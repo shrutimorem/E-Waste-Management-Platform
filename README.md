@@ -1,4 +1,4 @@
-# E-Waste-Management-Platform
+# E-Waste Management Platform
 # ♻️ E-Waste Management Platform
 
 A web-based platform developed to promote responsible electronic waste recycling and encourage sustainable practices. The platform helps users register electronic devices for recycling, track environmental impact, earn eco-credits, and explore eco-friendly rewards.
